@@ -1,0 +1,59 @@
+    body{
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      padding: 24px;
+      color:#111;
+    }
+
+    h1{
+      margin: 0 0 14px 0;
+      font-size: 42px;
+      font-weight: 800;
+    }
+
+    .row{
+      display:flex;
+      gap:14px;
+      margin-bottom: 12px;
+    }
+
+    .slot{
+      width: 110px;
+      height: 110px;
+      border-radius: 12px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      user-select:none;
+    }
+    
+    .blue{
+      background:#2f7fbf;
+      box-shadow: 0 2px 0 rgba(0,0,0,.08);
+    }
+
+    .slot img{
+      width: 78%;
+      height: 78%;
+      object-fit: contain;
+      display:block;
+    }
+
+    button{
+      font-size: 16px;
+      padding: 6px 14px;
+      border: 1px solid #999;
+      border-radius: 6px;
+      background:#fff;
+      cursor:pointer;
+    }
+    button:active{ transform: translateY(2px); }
+
+    .hint{
+      margin-top: 10px;
+      font-size: 18px;
+    }
+    .digits{
+      letter-spacing: .2em;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="th">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>สุ่มตัวเลข</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <h1>สุ่มตัวเลข</h1>
+
+    <div class="row" id="board">
+        <div class="slot blue"><img id="d0" src="img/0.png" alt="digit 0"></div>
+        <div class="slot blue"><img id="d1" src="img/0.png" alt="digit 0"></div>
+        <div class="slot blue"><img id="d2" src="img/0.png" alt="digit 0"></div>
+
+        <div class="slot blue"><img id="d3" src="img/0.png" alt="digit 0"></div>
+        <div class="slot blue"><img id="d4" src="img/0.png" alt="digit 0"></div>
+        <div class="slot blue"><img id="d5" src="img/0.png" alt="digit 0"></div>
+    </div>
+
+    <button id="btn">สร้าง</button>
+
+
+
+    <script>
+
+        const IMG_DIR = "img/";
+
+        const imgs = [
+            document.getElementById("d0"),
+            document.getElementById("d1"),
+            document.getElementById("d2"),
+            document.getElementById("d3"),
+            document.getElementById("d4"),
+            document.getElementById("d5"),
+        ];
+
+        function randDigit() {
+            return Math.floor(Math.random() * 10); // 0-9
+        }
+
+        function setDigit(imgEl, digit) {
+            imgEl.src = IMG_DIR + digit + ".png";
+            imgEl.alt = "digit " + digit;
+        }
+
+        function generate6() {
+            for (let i = 0; i < imgs.length; i++) {
+                const d = randDigit();
+                setDigit(imgs[i], d);
+            }
+        }
+
+        document.getElementById("btn").addEventListener("click", generate6);
+
+        // generate6();
+    </script>
+</body>
+
+</html>
